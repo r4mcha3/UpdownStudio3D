@@ -1,2 +1,2 @@
 # Updown-Studio-3D
-A DirectX 12 3D Engine created with Visual Studio 2022.
+A 3D Engine for Visual Studio 2022 created with DirectX12
